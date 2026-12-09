@@ -1,0 +1,18 @@
+# Local cache
+.cache/
+
+# Node.js
+node_modules/
+
+# .NET
+**/bin/
+**/obj/
+
+# Angular
+**/.angular/
+**/dist/
+
+# Environment variables
+.env
+.env.*
+!.env.example
