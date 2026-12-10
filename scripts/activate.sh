@@ -21,21 +21,11 @@ fi
 
 nvm use "$(cat "$PROJECT_ROOT/.nvmrc")" || return 1
 
-# .NET SDK
-export DOTNET_ROOT="$HOME/.dotnet/10"
-
-if [ ! -x "$DOTNET_ROOT/dotnet" ]; then
-    echo "Error: .NET SDK not found."
+# Global .NET SDK
+if ! command -v dotnet >/dev/null 2>&1; then
+    echo "Error: Global .NET SDK not found."
     return 1
 fi
-
-case ":$PATH:" in
-    *":$DOTNET_ROOT:"*) ;;
-    *) export PATH="$DOTNET_ROOT:$PATH" ;;
-esac
-
-# Local NuGet packages
-export NUGET_PACKAGES="$PROJECT_ROOT/.cache/nuget/packages"
 
 # Environment information
 echo "================================"
@@ -44,4 +34,5 @@ echo "================================"
 echo "Node.js: $(node --version)"
 echo "npm:     $(npm --version)"
 echo ".NET:    $(dotnet --version)"
+echo "SDK:     $(command -v dotnet)"
 echo "================================"
