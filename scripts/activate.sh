@@ -22,10 +22,11 @@ fi
 nvm use "$(cat "$PROJECT_ROOT/.nvmrc")" || return 1
 
 # Global .NET SDK
-if ! command -v dotnet >/dev/null 2>&1; then
-    echo "Error: Global .NET SDK not found."
-    return 1
-fi
+set -a
+
+source .env
+
+set +a
 
 # Environment information
 echo "================================"
@@ -33,6 +34,4 @@ echo "Panel Ward - Development"
 echo "================================"
 echo "Node.js: $(node --version)"
 echo "npm:     $(npm --version)"
-echo ".NET:    $(dotnet --version)"
-echo "SDK:     $(command -v dotnet)"
 echo "================================"
