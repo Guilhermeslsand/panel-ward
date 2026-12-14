@@ -1,6 +1,36 @@
 spring:
   application:
     name: panel-ward-api
+  
+  config:
+    import: optional:file:../.env[.properties]
+
+  datasource:
+    hikari:
+      maximum-pool-size: 5
+      minimum-idle: 1
+      connection-timeout: 5000
+  
+  jpa:
+    open-in-view: false
+
+    hibernate:
+      ddl-auto: validate
+    
+    properties:
+      hibernate:
+        default_schema: panel-ward
+        jdbc:
+          time_zone: UTC
+  
+  flyway:
+    enabled: true
+    locations: classpath:db/migration
+    default-schema: panel_ward
+    schemas: panel_ward
+    create-schemas: true
+    baseline-on-migrate: false
+    clean-disabled: true
 
 server:
   address: 127.0.0.1
