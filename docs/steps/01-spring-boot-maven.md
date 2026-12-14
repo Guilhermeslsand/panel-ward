@@ -285,3 +285,10 @@ JDBC, HikariCP, Hibernate, JPA, Flyway e verificação do schema existente. Não
 - https://maven.apache.org/guides/introduction/introduction-to-the-lifecycle.html
 - https://docs.spring.io/spring-framework/reference/core/beans.html
 - https://docs.oracle.com/en/java/javase/21/docs/specs/jvms/jvms-5.html
+
+
+## Registro de validação — 14/12/2026
+
+Evidência fornecida pelo desenvolvedor: `./mvnw --version && ./mvnw clean verify` executado em `backend/`. Java 21.0.13.1 (Eclipse Adoptium), Maven 3.10.3, Spring Boot 4.1.3, Tomcat 11.0.27. Compilação de 4 fontes e 2 fontes de teste, release 21. `StatusEndpointTest` e `PanelWardApiApplicationTests`: 2 testes, 0 falhas, 0 erros, 0 ignorados. Tomcat iniciou na porta aleatória 42221 para teste HTTP; JAR executável repacotado em `target/panel-ward-api-0.0.1-SNAPSHOT.jar`. BUILD SUCCESS em 5,584 s.
+
+Aviso não bloqueante: Mockito carregou Byte Buddy dinamicamente; configurar Java Agent explícito na etapa 03. As mensagens de busca de configuração são informativas, pois a classe principal foi encontrada. O checklist interativo foi marcado integralmente pelo desenvolvedor; o log não demonstra isoladamente a execução manual do JAR, curl do Actuator ou exercícios. Build e teste HTTP automatizado confirmados; demais itens marcados pelo usuário, sem log individual. Commit não verificado. Etapa 01 liberada para avançar.
