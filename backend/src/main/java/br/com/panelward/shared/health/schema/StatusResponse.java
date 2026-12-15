@@ -1,4 +1,4 @@
-package br.com.panelward.shared.helth.schema;
+package br.com.panelward.shared.health.schema;
 
 public record StatusResponse(
     String application,

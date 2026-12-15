@@ -32,6 +32,20 @@ spring:
     baseline-on-migrate: false
     clean-disabled: true
 
+  springdoc:
+    api-docs:
+      enabled: false
+      version: openapi_3_0
+  
+    swagger-ui:
+      enabled: false
+  
+    paths-to-match: /api/**
+  
+  logging:
+    pattern:
+      level: "%5p [requestId=%X{requestId:-}]"
+
 server:
   address: 127.0.0.1
   port: 8080

@@ -1,11 +1,11 @@
-package br.com.panelward.shared.helth.controller;
+package br.com.panelward.shared.health.controller;
 
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
 
-import br.com.panelward.shared.helth.schema.StatusResponse;
-import br.com.panelward.shared.helth.service.StatusService;
+import br.com.panelward.shared.health.schema.StatusResponse;
+import br.com.panelward.shared.health.service.StatusService;
 
 @RestController
 @RequestMapping("api/status")

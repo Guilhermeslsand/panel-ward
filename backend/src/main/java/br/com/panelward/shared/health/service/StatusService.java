@@ -1,7 +1,8 @@
-package br.com.panelward.shared.helth.service;
+package br.com.panelward.shared.health.service;
 
-import br.com.panelward.shared.helth.schema.StatusResponse;
-import org.springframework.stereotype.Service;;
+import org.springframework.stereotype.Service;
+
+import br.com.panelward.shared.health.schema.StatusResponse;;
 
 @Service
 public class StatusService {
