@@ -1,0 +1,35 @@
+.subtitle {
+    color: #64748b;
+    margin-bottom: 1.5rem;
+}
+
+.dashboard-grid {
+    display: grid;
+    gap: 1.25rem;
+}
+
+.connection {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+.connected {
+    color: #168458;
+}
+
+.error {
+    color: #b91c1c;
+}
+
+.gauge {
+    width: 100%;
+    height: 280px;
+}
+
+.chart-description {
+    text-align: center;
+    color: #64748b;
+}

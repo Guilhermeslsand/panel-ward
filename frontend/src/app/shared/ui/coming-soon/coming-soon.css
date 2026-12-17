@@ -1,0 +1,8 @@
+.empty-state {
+    padding: 3rem 1rem;
+    text-align: center;
+    color: #64748b;
+}
+.empty-state i {
+    font-size: 2rem;
+}

@@ -1,0 +1,62 @@
+<h1>Visão Geral</h1>
+
+<p class="subtitle">
+    Indicadores
+</p>
+
+<div class="dashboard-grid">
+    <p-card header="Conexão com o backend">
+        <div class="connection">
+            <div>
+                <strong
+                    role="status"
+                    [class.connected]="connected()"
+                >
+                    {{ statusLabel() }}
+                </strong>
+
+                @if (status(); as response) {
+                <p>{{ response.application }}</p>
+                }
+
+                @if (error(); as failure) {
+                    <p class="error" role="alert">
+                        {{ failure.message }}
+                    </p>
+
+                    @if (failure.problem.requestId) {
+                        <small>
+                        Request ID:
+                        {{ failure.problem.requestId }}
+                        </small>
+                    }
+                }
+            </div>
+
+            <p-button
+                label="Atualizar"
+                icon="pi pi-refresh"
+                [loading]="loading()"
+                [disabled]="loading()"
+                (onClick)="refresh()"
+            />
+        </div>
+        </p-card>
+
+        <p-card header="Demonstração de gráfico">
+            <p class="subtitle">
+            Dados fictícios — validação do ECharts.
+            </p>
+
+            <div
+            echarts
+            [options]="gaugeOptions"
+            class="gauge"
+            aria-hidden="true"
+            ></div>
+
+            <p class="chart-description">
+            Meta ilustrativa: 75% de 100%.
+            </p>
+        </p-card>
+</div>
